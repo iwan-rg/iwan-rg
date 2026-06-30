@@ -7,10 +7,15 @@
 **Arabic Natural Language Processing · King Saud University**
 
 [![Website](https://img.shields.io/badge/Website-iwan.ksu.edu.sa-0084BD?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iwan.ksu.edu.sa/ar)
+[![Live Site](https://img.shields.io/badge/Live%20Site-iwan--rg.github.io-00638C?style=for-the-badge&logo=githubpages&logoColor=white)](https://iwan-rg.github.io)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-iwan--rg-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/iwan-rg)
 [![X](https://img.shields.io/badge/@IWAN__RG-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/IWAN_RG)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iWANRG)
 [![Google Scholar](https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=4_41y40AAAAJ&hl=en)
+
+<br/>
+
+[![GitHub followers](https://img.shields.io/github/followers/iwan-rg?style=social)](https://github.com/iwan-rg?tab=followers)
 
 </div>
 
