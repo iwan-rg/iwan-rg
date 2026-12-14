@@ -11,7 +11,7 @@
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-iwan--rg-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/iwan-rg)
 [![X](https://img.shields.io/badge/@IWAN__RG-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/IWAN_RG)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iWANRG)
-[![Google Scholar](https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=4_41y40AAAAJ&hl=en)
+[![Google Scholar](https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=T08HWpEAAAAJ&hl=en)
 
 <br/>
 
@@ -43,7 +43,7 @@
 
 * 🌐 **Website** — [iwan-rg.github.io](https://iwan-rg.github.io) · [iwan.ksu.edu.sa](https://iwan.ksu.edu.sa/ar)
 * 🤗 **Hugging Face** — [huggingface.co/iwan-rg](https://huggingface.co/iwan-rg) — open models & datasets
-* 📚 **Publications** — [Google Scholar](https://scholar.google.com/citations?user=4_41y40AAAAJ&hl=en)
+* 📚 **Publications** — [Google Scholar](https://scholar.google.com/citations?user=T08HWpEAAAAJ&hl=en)
 * ▶️ **YouTube** — [@iWANRG](https://www.youtube.com/@iWANRG) — talks, tutorials & seminars
 
 ## Contact Us
